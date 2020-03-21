@@ -20,6 +20,5 @@
 * Added Xisuma's vanilla and crafting tweaks datapacks.
 * https://vanillatweaks.net/picker/crafting-tweaks/
 * https://vanillatweaks.net/picker/datapacks/
-
 * See the list of selected datapack for vanilla tweaks
 * https://discordapp.com/channels/670206142856822795/672251617684226059/674445762343600138
