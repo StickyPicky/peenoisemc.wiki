@@ -15,7 +15,7 @@
 
 ***
 
-**Gameplay additions from vanilla **
+**Gameplay additions from vanilla**
 
 * Added Xisuma's vanilla and crafting tweaks datapacks.
 * https://vanillatweaks.net/picker/crafting-tweaks/
